@@ -34,9 +34,9 @@ Built with React, Tailwind CSS, Node.js, MongoDB, LangChain, and the Google Gemi
 
 ### [Digital Banking Management System](https://github.com/karan3020raj/Digital-Bank-Management-System)
 
-A banking management system built with Java and Spring Boot, exposing REST APIs backed by MySQL. Focused on reliable data handling with ACID transactions and database indexing for faster queries.
+A desktop banking application built with Java Swing/AWT, JDBC and MySQL. It supports account signup and login, PIN handling, cash deposit and withdrawal, fast cash, balance enquiry and a mini statement of recent transactions.
 
-Built with Java, Spring Boot, MySQL, and REST APIs.
+Built with Java, Swing/AWT, JDBC, and MySQL.
 
 ### [Cab Booking System](https://github.com/karan3020raj/Cab-Booking-System)
 
