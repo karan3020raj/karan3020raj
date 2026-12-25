@@ -26,6 +26,12 @@ Git, GitHub, Postman, OOP, DBMS, SDLC, debugging
 
 ## 🚀 Featured projects
 
+### [DocuMind AI — Cognitive Document Assistant](https://github.com/karan3020raj/documind-ai)
+
+A cognitive assistant that answers questions from uploaded PDFs using a RAG pipeline: PDF parsing, chunking, TF-IDF retrieval, and context-aware generation with cited sources (optional Gemini API).
+
+Built with Node.js, Express, RAG, Gemini API.
+
 ### Chat with PDF
 
 An AI-powered RAG application that lets users upload a PDF and ask questions about its contents. Documents are split into chunks and embedded for retrieval, and answers are generated with context from the document using LangChain and the Google Gemini API. Includes chat history so conversations stay in context.
